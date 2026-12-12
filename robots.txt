@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://relation-debate.pages.dev/sitemap.xml
